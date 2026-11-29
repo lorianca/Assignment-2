@@ -90,3 +90,5 @@ ldd simple_program ->  display all dynamic libraries
 ## 3- what is the job of the Loader ??
 loader runs when the program start ,its role to get the excutable file from hard disk to memory 
 
+# what MakeFile do ??
+it collect all code of the program then  automate complie c file  all at the same time 
